@@ -1,0 +1,15 @@
+# Wyniki kompilacji
+[Bb]in/
+[Oo]bj/
+
+# Ustawienia użytkownika Visual Studio / Rider / VS Code
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+
+# Baza danych SQLite (tworzona przy uruchomieniu)
+*.db
+*.db-shm
+*.db-wal
